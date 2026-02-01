@@ -7,4 +7,4 @@ Bin counts at 10kb resolution,
 Segments, 
 RNA counts 
 
-Additionally code used in the manuscript for calculations is included here. 
+Additionally code used in the manuscript for calculations is included here as well as a tsv file with all aneuploid single-cells gene copy number calls. 
